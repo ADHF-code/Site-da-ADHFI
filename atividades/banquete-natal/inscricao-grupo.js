@@ -4,7 +4,7 @@
   const slots = [...form.querySelectorAll('[data-participant]')];
   const counter = document.getElementById('group-count');
   const add = document.getElementById('add-person');
-  let visible = Math.max(4, ...slots.map((slot, index) =>
+  let visible = Math.max(3, ...slots.map((slot, index) =>
     [...slot.querySelectorAll('input, select')].some(field => field.value) ? index + 1 : 0));
   function showSlots() {
     slots.forEach((slot, index) => {
@@ -33,13 +33,13 @@
         count++;
         if (type.value === 'Adulto') adults++;
       }
-      name.required = active && (index < 4 || started);
-      type.required = active && (index < 4 || started);
-      meal.required = active && (index < 4 || started);
+      name.required = active && (index < 3 || started);
+      type.required = active && (index < 3 || started);
+      meal.required = active && (index < 3 || started);
       name.setCustomValidity(name.value && !filled ? 'Indica o nome da pessoa.' : '');
     }
     slots[0].querySelector('[name$="_tipo"]').setCustomValidity(adults < 2 ? 'Cada mesa tem de incluir pelo menos 2 adultos.' : '');
-    counter.textContent = count + ' de 7 pessoas · ' + adults + ' adulto(s) · mínimo 4 pessoas e 2 adultos';
+    counter.textContent = count + ' de 7 pessoas · ' + adults + ' adulto(s) · mínimo 3 pessoas e 2 adultos';
   }
   form.addEventListener('input', validate);
   form.addEventListener('change', validate);
