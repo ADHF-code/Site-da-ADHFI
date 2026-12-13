@@ -115,7 +115,7 @@
     },
     {
       "endDate": "2026-12-21",
-      "time": "Saída 16h30 · regresso 19h30",
+      "time": "Tarde · saída 16h30 · regresso 19h30",
       "location": null,
       "labels": [
         "adhfi",
@@ -133,14 +133,15 @@
       "image": "/assets/adhfi-atividades.webp",
       "url": "/atividades/ferias-dezembro-21/",
       "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026",
-      "registrationUrl": "/atividades/dezembro/"
+      "registrationUrl": "/atividades/dezembro/",
+      "timelineOrder": 2
     },
     {
       "id": "ifc-natal-semana1-2026",
-      "title": "IFC Christmas Camp · 21, 22 e 23 de dezembro",
+      "title": "IFC Futsal · Semana 1",
       "startDate": "2026-12-21",
       "endDate": "2026-12-23",
-      "time": "De manhã · consultar horários na inscrição",
+      "time": "Manhã · 21, 22 e 23 de dezembro",
       "location": "Odivelas",
       "labels": [
         "adhfi",
@@ -151,12 +152,13 @@
       "price": null,
       "includes": [],
       "excludes": [],
-      "description": "Treinos de elite de futsal com treinadores de elite. Consulta o programa e faz a inscrição no site do IFC.",
+      "description": "IFC Futsal de manhã, Semana 1: 21, 22 e 23 de dezembro. Inscrição no formulário próprio do IFC.",
       "image": "/assets/adhfi-atividades.webp",
       "url": "/atividades/ifc-natal-semana1-2026/",
       "registrationStatus": "open",
       "registrationUrl": "https://ifchallenge.netlify.app/futsal/#inscricoes",
-      "source": "IFC Christmas Camp 2026 · programação ADHFI"
+      "source": "IFC Christmas Camp 2026 · programação ADHFI",
+      "timelineOrder": 1
     },
     {
       "endDate": "2026-12-22",
@@ -178,7 +180,8 @@
       "image": "/assets/adhfi-atividades.webp",
       "url": "/atividades/ferias-dezembro-22/",
       "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026",
-      "registrationUrl": "/atividades/dezembro/"
+      "registrationUrl": "/atividades/dezembro/",
+      "timelineOrder": 1
     },
     {
       "endDate": "2026-12-23",
@@ -200,7 +203,8 @@
       "image": "/assets/adhfi-atividades.webp",
       "url": "/atividades/ferias-dezembro-23/",
       "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026",
-      "registrationUrl": "/atividades/dezembro/"
+      "registrationUrl": "/atividades/dezembro/",
+      "timelineOrder": 1
     },
     {
       "endDate": "2026-12-28",

@@ -7,3 +7,10 @@
 
 /* Formulários independentes de dezembro */
 .december-forms{margin:28px 0 34px}.december-forms h2{margin:8px 0 16px}.december-form-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.december-form-card{display:flex;flex-direction:column;gap:8px;min-height:145px;padding:20px;border:1px solid #dfe5ef;border-radius:16px;background:#fff;text-decoration:none}.december-form-card strong{font-size:18px}.december-form-card span{font-size:13px;color:#58657c;line-height:1.5}.december-form-card b{margin-top:auto;color:#bc6c0a}.december-form-card.featured{background:#11244b;color:#fff}.december-form-card.featured span,.december-form-card.featured b{color:#fff}@media(max-width:760px){.december-form-grid{grid-template-columns:1fr}}
+
+/* Timeline: distinguish morning/afternoon on the same day */
+.timeline-stop.same-day{margin-left:-26px}
+.timeline-stop.same-day .stop-month{visibility:hidden}
+.timeline-stop.same-day .stop-day{font-size:1.55rem}
+.stop-slot{display:block;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:#966008;margin-bottom:4px}
+@media(max-width:700px){.timeline-stop.same-day{margin-left:-12px}}
