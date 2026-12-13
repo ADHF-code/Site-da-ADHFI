@@ -115,24 +115,25 @@
     },
     {
       "endDate": "2026-12-21",
-      "time": "De tarde · horário exato a comunicar",
+      "time": "Saída 16h30 · regresso 19h30",
       "location": null,
       "labels": [
         "adhfi",
         "cfi"
       ],
       "category": "Férias",
-      "price": null,
+      "price": "5 €",
       "includes": [],
       "excludes": [],
-      "registrationStatus": "soon",
+      "registrationStatus": "open",
       "id": "ferias-dezembro-21-2026",
-      "title": "Luzes de Natal em Lisboa",
+      "title": "Luzes de Natal",
       "startDate": "2026-12-21",
-      "description": "De tarde: Ver as luzes em Lisboa. Preços, transportes, horários exatos e inscrições serão comunicados às famílias. Os detalhes por definir mantêm-se provisórios.",
+      "description": "Atividade da tarde: passeio pelas Luzes de Natal. Saída às 16h30 e regresso previsto às 19h30.",
       "image": "/assets/adhfi-atividades.webp",
       "url": "/atividades/ferias-dezembro-21/",
-      "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026"
+      "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026",
+      "registrationUrl": "/atividades/dezembro/"
     },
     {
       "id": "ifc-natal-semana1-2026",
@@ -159,66 +160,69 @@
     },
     {
       "endDate": "2026-12-22",
-      "time": "De tarde · horário exato a comunicar",
+      "time": "Durante a tarde",
       "location": null,
       "labels": [
         "adhfi",
         "cfi"
       ],
       "category": "Férias",
-      "price": null,
+      "price": "Grátis",
       "includes": [],
       "excludes": [],
-      "registrationStatus": "soon",
+      "registrationStatus": "open",
       "id": "ferias-dezembro-22-2026",
-      "title": "Wonderland",
+      "title": "Jogos de tabuleiro",
       "startDate": "2026-12-22",
-      "description": "De tarde: Wonderland. Preços, transportes, horários exatos e inscrições serão comunicados às famílias. Os detalhes por definir mantêm-se provisórios.",
+      "description": "Atividade da tarde: jogos de tabuleiro. Participação gratuita.",
       "image": "/assets/adhfi-atividades.webp",
       "url": "/atividades/ferias-dezembro-22/",
-      "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026"
+      "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026",
+      "registrationUrl": "/atividades/dezembro/"
     },
     {
       "endDate": "2026-12-23",
-      "time": "De tarde · horário exato a comunicar",
+      "time": "Saída 14h30 · regresso 18h00",
       "location": null,
       "labels": [
         "adhfi",
         "cfi"
       ],
       "category": "Férias",
-      "price": null,
+      "price": "5 €",
       "includes": [],
       "excludes": [],
-      "registrationStatus": "soon",
+      "registrationStatus": "open",
       "id": "ferias-dezembro-23-2026",
-      "title": "Desafio de Natal em Lisboa",
+      "title": "Wonderland",
       "startDate": "2026-12-23",
-      "description": "De tarde: Desafio de Natal em Lisboa. Preços, transportes, horários exatos e inscrições serão comunicados às famílias. Os detalhes por definir mantêm-se provisórios.",
+      "description": "Atividade da tarde: Wonderland. Saída às 14h30 e regresso previsto às 18h00.",
       "image": "/assets/adhfi-atividades.webp",
       "url": "/atividades/ferias-dezembro-23/",
-      "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026"
+      "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026",
+      "registrationUrl": "/atividades/dezembro/"
     },
     {
       "endDate": "2026-12-28",
-      "time": "De tarde · horário exato a comunicar",
+      "time": "Horário a definir",
       "location": null,
       "labels": [
         "adhfi",
         "cfi"
       ],
       "category": "Férias",
-      "price": null,
+      "price": "A combinar",
       "includes": [],
       "excludes": [],
-      "registrationStatus": "soon",
+      "registrationStatus": "open",
       "id": "ferias-dezembro-28-2026",
-      "title": "Filme de Natal",
+      "title": "UBBO · Pista de gelo e escorrega",
       "startDate": "2026-12-28",
-      "description": "De tarde: Filme de Natal. Preços, transportes, horários exatos e inscrições serão comunicados às famílias. Os detalhes por definir mantêm-se provisórios.",
+      "description": "Atividade da tarde no UBBO: pista de gelo e escorrega. Horários e valor final a confirmar.",
       "image": "/assets/adhfi-atividades.webp",
       "url": "/atividades/ferias-dezembro-28/",
-      "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026"
+      "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026",
+      "registrationUrl": "/atividades/dezembro/"
     },
     {
       "id": "ifc-natal-semana2-2026",
@@ -245,45 +249,47 @@
     },
     {
       "endDate": "2026-12-29",
-      "time": "De tarde · horário exato a comunicar",
+      "time": "Horário a definir",
       "location": null,
       "labels": [
         "adhfi",
         "cfi"
       ],
       "category": "Férias",
-      "price": null,
+      "price": "10 € · bilhete incluído",
       "includes": [],
       "excludes": [],
-      "registrationStatus": "soon",
+      "registrationStatus": "open",
       "id": "ferias-dezembro-29-2026",
       "title": "Cinema",
       "startDate": "2026-12-29",
-      "description": "De tarde: Cinema. Preços, transportes, horários exatos e inscrições serão comunicados às famílias. Os detalhes por definir mantêm-se provisórios.",
+      "description": "Atividade da tarde: cinema, com bilhete incluído. Horário a definir.",
       "image": "/assets/adhfi-atividades.webp",
       "url": "/atividades/ferias-dezembro-29/",
-      "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026"
+      "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026",
+      "registrationUrl": "/atividades/dezembro/"
     },
     {
       "endDate": "2026-12-30",
-      "time": "De tarde · horário exato a comunicar",
+      "time": "Saída 13h30* · regresso 17h30*",
       "location": null,
       "labels": [
         "adhfi",
         "cfi"
       ],
       "category": "Férias",
-      "price": null,
+      "price": "5 €*",
       "includes": [],
       "excludes": [],
-      "registrationStatus": "soon",
+      "registrationStatus": "open",
       "id": "ferias-dezembro-30-2026",
-      "title": "Férias de dezembro · Programa por definir",
+      "title": "Planetário · Fantasma do Universo",
       "startDate": "2026-12-30",
-      "description": "De tarde: Programa da tarde por definir. A ADHFI estará aberta todo o dia, em horário normal. Preços, transportes, horários exatos e inscrições serão comunicados às famílias. Os detalhes por definir mantêm-se provisórios.",
+      "description": "Planetário — Fantasma do Universo. Sessão pretendida às 15h00. Horários, reserva e preço por confirmar.",
       "image": "/assets/adhfi-atividades.webp",
       "url": "/atividades/ferias-dezembro-30/",
-      "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026"
+      "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026",
+      "registrationUrl": "/atividades/dezembro/"
     }
   ]
 }
