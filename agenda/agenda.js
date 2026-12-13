@@ -2,7 +2,7 @@ const labels={adhfi:'ADHFI',cfi:'CFI',ifc:'IFC',mbi:'MBi'};
 const params=new URLSearchParams(location.search);
 const origin=params.get('origem');
 let valencia=(labels[params.get('valencia')]||params.get('valencia')==='ferias')?params.get('valencia'):'all';
-let period=['upcoming','past'].includes(params.get('periodo'))?params.get('periodo'):'all';
+let period=['upcoming','past'].includes(params.get('periodo'))?params.get('periodo'):'upcoming';
 let events=[],selected;
 const today=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Lisbon',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const matchesValencia=e=>valencia==='all'||(valencia==='ferias'?e.category.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()==='ferias':e.labels.includes(valencia));

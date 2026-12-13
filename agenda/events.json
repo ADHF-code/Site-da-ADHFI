@@ -48,7 +48,7 @@
       "description": "Escolhe o teu filme: Ebenezer às 12h50 ou O Gato do Chapéu às 13h30. Levar dinheiro para almoço no Strada.",
       "image": "/assets/agenda-cinema.webp",
       "url": "/atividades/cinema-strada/",
-      "registrationStatus": "open"
+      "registrationStatus": "closed"
     },
     {
       "id": "kidzania-2026",
@@ -71,7 +71,7 @@
       "description": "Um dia em cheio. A tua cidade espera-te! Viagem de autocarro entre a associação e o UBBO. Escolhe cachorro ou pizza no formulário.",
       "image": "/assets/kidzania-adhfi.webp",
       "url": "/atividades/kidzania/",
-      "registrationStatus": "open"
+      "registrationStatus": "closed"
     },
     {
       "endDate": "2026-12-08",
@@ -84,7 +84,7 @@
       "price": null,
       "includes": [],
       "excludes": [],
-      "registrationStatus": "soon",
+      "registrationStatus": "closed",
       "id": "festa-bolinha-natal-2026",
       "title": "Festa de Natal do Moinho do Bolinha",
       "startDate": "2026-12-08",
@@ -101,7 +101,8 @@
       "time": "Portas 18h40 · Início 19h00 · Fim 22h00",
       "location": "Escola Vasco Santana",
       "labels": [
-        "adhfi"
+        "adhfi",
+        "cfi"
       ],
       "category": "Eventos",
       "price": "5 € · crianças até aos 15 anos | 15 € · adultos",
@@ -114,11 +115,11 @@
     },
     {
       "endDate": "2026-12-21",
-      "time": "IFC Futsal de manhã · horários exatos a comunicar",
+      "time": "De tarde · horário exato a comunicar",
       "location": null,
       "labels": [
         "adhfi",
-        "ifc"
+        "cfi"
       ],
       "category": "Férias",
       "price": null,
@@ -126,20 +127,43 @@
       "excludes": [],
       "registrationStatus": "soon",
       "id": "ferias-dezembro-21-2026",
-      "title": "IFC Futsal + Luzes de Natal em Lisboa",
+      "title": "Luzes de Natal em Lisboa",
       "startDate": "2026-12-21",
-      "description": "Manhã: IFC Futsal. Tarde: Ver as luzes em Lisboa. Preços, transportes, horários exatos e inscrições serão comunicados às famílias. Os detalhes por definir mantêm-se provisórios.",
+      "description": "De tarde: Ver as luzes em Lisboa. Preços, transportes, horários exatos e inscrições serão comunicados às famílias. Os detalhes por definir mantêm-se provisórios.",
       "image": "/assets/adhfi-atividades.webp",
       "url": "/atividades/ferias-dezembro-21/",
-      "source": "Comunicação às famílias e cartaz de 14/11/2026"
+      "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026"
+    },
+    {
+      "id": "ifc-natal-semana1-2026",
+      "title": "IFC Christmas Camp · 21, 22 e 23 de dezembro",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-23",
+      "time": "De manhã · consultar horários na inscrição",
+      "location": "Odivelas",
+      "labels": [
+        "adhfi",
+        "cfi",
+        "ifc"
+      ],
+      "category": "Férias",
+      "price": null,
+      "includes": [],
+      "excludes": [],
+      "description": "Treinos de elite de futsal com treinadores de elite. Consulta o programa e faz a inscrição no site do IFC.",
+      "image": "/assets/adhfi-atividades.webp",
+      "url": "/atividades/ifc-natal-semana1-2026/",
+      "registrationStatus": "open",
+      "registrationUrl": "https://ifchallenge.netlify.app/futsal/#inscricoes",
+      "source": "IFC Christmas Camp 2026 · programação ADHFI"
     },
     {
       "endDate": "2026-12-22",
-      "time": "IFC Futsal de manhã · horários exatos a comunicar",
+      "time": "De tarde · horário exato a comunicar",
       "location": null,
       "labels": [
         "adhfi",
-        "ifc"
+        "cfi"
       ],
       "category": "Férias",
       "price": null,
@@ -147,20 +171,20 @@
       "excludes": [],
       "registrationStatus": "soon",
       "id": "ferias-dezembro-22-2026",
-      "title": "IFC Futsal + Wonderland",
+      "title": "Wonderland",
       "startDate": "2026-12-22",
-      "description": "Manhã: IFC Futsal. Tarde: Wonderland. Preços, transportes, horários exatos e inscrições serão comunicados às famílias. Os detalhes por definir mantêm-se provisórios.",
+      "description": "De tarde: Wonderland. Preços, transportes, horários exatos e inscrições serão comunicados às famílias. Os detalhes por definir mantêm-se provisórios.",
       "image": "/assets/adhfi-atividades.webp",
       "url": "/atividades/ferias-dezembro-22/",
-      "source": "Comunicação às famílias e cartaz de 14/11/2026"
+      "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026"
     },
     {
       "endDate": "2026-12-23",
-      "time": "IFC Futsal de manhã · horários exatos a comunicar",
+      "time": "De tarde · horário exato a comunicar",
       "location": null,
       "labels": [
         "adhfi",
-        "ifc"
+        "cfi"
       ],
       "category": "Férias",
       "price": null,
@@ -168,20 +192,20 @@
       "excludes": [],
       "registrationStatus": "soon",
       "id": "ferias-dezembro-23-2026",
-      "title": "IFC Futsal + Desafio de Natal em Lisboa",
+      "title": "Desafio de Natal em Lisboa",
       "startDate": "2026-12-23",
-      "description": "Manhã: IFC Futsal. Tarde: Desafio de Natal em Lisboa. Preços, transportes, horários exatos e inscrições serão comunicados às famílias. Os detalhes por definir mantêm-se provisórios.",
+      "description": "De tarde: Desafio de Natal em Lisboa. Preços, transportes, horários exatos e inscrições serão comunicados às famílias. Os detalhes por definir mantêm-se provisórios.",
       "image": "/assets/adhfi-atividades.webp",
       "url": "/atividades/ferias-dezembro-23/",
-      "source": "Comunicação às famílias e cartaz de 14/11/2026"
+      "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026"
     },
     {
       "endDate": "2026-12-28",
-      "time": "IFC Futsal de manhã · horários exatos a comunicar",
+      "time": "De tarde · horário exato a comunicar",
       "location": null,
       "labels": [
         "adhfi",
-        "ifc"
+        "cfi"
       ],
       "category": "Férias",
       "price": null,
@@ -189,20 +213,43 @@
       "excludes": [],
       "registrationStatus": "soon",
       "id": "ferias-dezembro-28-2026",
-      "title": "IFC Futsal + Filme de Natal",
+      "title": "Filme de Natal",
       "startDate": "2026-12-28",
-      "description": "Manhã: IFC Futsal. Tarde: Filme de Natal. Preços, transportes, horários exatos e inscrições serão comunicados às famílias. Os detalhes por definir mantêm-se provisórios.",
+      "description": "De tarde: Filme de Natal. Preços, transportes, horários exatos e inscrições serão comunicados às famílias. Os detalhes por definir mantêm-se provisórios.",
       "image": "/assets/adhfi-atividades.webp",
       "url": "/atividades/ferias-dezembro-28/",
-      "source": "Comunicação às famílias e cartaz de 14/11/2026"
+      "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026"
+    },
+    {
+      "id": "ifc-natal-semana2-2026",
+      "title": "IFC Christmas Camp · 28, 29 e 30 de dezembro",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-30",
+      "time": "De manhã · consultar horários na inscrição",
+      "location": "Odivelas",
+      "labels": [
+        "adhfi",
+        "cfi",
+        "ifc"
+      ],
+      "category": "Férias",
+      "price": null,
+      "includes": [],
+      "excludes": [],
+      "description": "Treinos de elite de futsal com treinadores de elite. Consulta o programa e faz a inscrição no site do IFC.",
+      "image": "/assets/adhfi-atividades.webp",
+      "url": "/atividades/ifc-natal-semana2-2026/",
+      "registrationStatus": "open",
+      "registrationUrl": "https://ifchallenge.netlify.app/futsal/#inscricoes",
+      "source": "IFC Christmas Camp 2026 · programação ADHFI"
     },
     {
       "endDate": "2026-12-29",
-      "time": "IFC Futsal de manhã · horários exatos a comunicar",
+      "time": "De tarde · horário exato a comunicar",
       "location": null,
       "labels": [
         "adhfi",
-        "ifc"
+        "cfi"
       ],
       "category": "Férias",
       "price": null,
@@ -210,20 +257,20 @@
       "excludes": [],
       "registrationStatus": "soon",
       "id": "ferias-dezembro-29-2026",
-      "title": "IFC Futsal + Cinema",
+      "title": "Cinema",
       "startDate": "2026-12-29",
-      "description": "Manhã: IFC Futsal. Tarde: Cinema. Preços, transportes, horários exatos e inscrições serão comunicados às famílias. Os detalhes por definir mantêm-se provisórios.",
+      "description": "De tarde: Cinema. Preços, transportes, horários exatos e inscrições serão comunicados às famílias. Os detalhes por definir mantêm-se provisórios.",
       "image": "/assets/adhfi-atividades.webp",
       "url": "/atividades/ferias-dezembro-29/",
-      "source": "Comunicação às famílias e cartaz de 14/11/2026"
+      "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026"
     },
     {
       "endDate": "2026-12-30",
-      "time": "IFC Futsal de manhã · horários exatos a comunicar",
+      "time": "De tarde · horário exato a comunicar",
       "location": null,
       "labels": [
         "adhfi",
-        "ifc"
+        "cfi"
       ],
       "category": "Férias",
       "price": null,
@@ -231,12 +278,12 @@
       "excludes": [],
       "registrationStatus": "soon",
       "id": "ferias-dezembro-30-2026",
-      "title": "IFC Futsal · Férias de dezembro",
+      "title": "Férias de dezembro · Programa por definir",
       "startDate": "2026-12-30",
-      "description": "Manhã: IFC Futsal. Tarde: Programa da tarde por definir. A ADHFI estará aberta todo o dia, em horário normal. Preços, transportes, horários exatos e inscrições serão comunicados às famílias. Os detalhes por definir mantêm-se provisórios.",
+      "description": "De tarde: Programa da tarde por definir. A ADHFI estará aberta todo o dia, em horário normal. Preços, transportes, horários exatos e inscrições serão comunicados às famílias. Os detalhes por definir mantêm-se provisórios.",
       "image": "/assets/adhfi-atividades.webp",
       "url": "/atividades/ferias-dezembro-30/",
-      "source": "Comunicação às famílias e cartaz de 14/11/2026"
+      "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026"
     }
   ]
 }
