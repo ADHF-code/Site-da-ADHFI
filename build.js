@@ -5,7 +5,7 @@ const outDir = path.join(__dirname, 'dist');
 fs.rmSync(outDir, { recursive: true, force: true });
 fs.mkdirSync(outDir, { recursive: true });
 
-for (const file of ['sitemap.xml', 'googled7f3aa5fad8b73a8.html', 'favicon.png']) {
+for (const file of ['sitemap.xml', 'googled7f3aa5fad8b73a8.html', 'favicon.png', 'robots.txt']) {
   if (fs.existsSync(file)) fs.copyFileSync(file, path.join(outDir, file));
 }
 
@@ -19,7 +19,7 @@ let html = fs.readFileSync('index.html', 'utf8');
 html = html.replace('<a href="#emacao">Em ação</a>', '<a href="/atividades/">Atividades e Férias</a>\n      <a href="#emacao">Em ação</a>');
 
 if (!html.includes('rel="canonical"')) {
-  html = html.replace('</head>', '<link rel="canonical" href="https://www.adhfi.site/">\n</head>');
+  html = html.replace('</head>', '<link rel="canonical" href="https://adhfi.site/">\n</head>');
 }
 
 if (!html.includes('livroreclamacoes.pt')) {
