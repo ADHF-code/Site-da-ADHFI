@@ -215,14 +215,18 @@
         "cfi"
       ],
       "category": "Férias",
-      "price": "A combinar",
-      "includes": [],
+      "price": "17 € por criança",
+      "includes": [
+        "Pista de gelo",
+        "Apoio de rena para patinagem",
+        "Rampa de gelo"
+      ],
       "excludes": [],
       "registrationStatus": "open",
       "id": "ferias-dezembro-28-2026",
-      "title": "UBBO · Pista de gelo e escorrega",
+      "title": "UBBO · Pista de gelo e rampa de gelo",
       "startDate": "2026-12-28",
-      "description": "Atividade da tarde no UBBO: pista de gelo e escorrega. Saída às 14h00; regresso e valor final a confirmar.",
+      "description": "Atividade da tarde no UBBO. 17 € por criança, com pista de gelo, apoio de rena para patinagem e rampa de gelo incluídos. Saída às 14h00; regresso a definir.",
       "image": "https://ubbo.pt/wp-content/uploads/2025/12/img_7747.jpeg",
       "url": "/atividades/ferias-dezembro-28/",
       "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026",
