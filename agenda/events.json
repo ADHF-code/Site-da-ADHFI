@@ -264,14 +264,17 @@
         "cfi"
       ],
       "category": "Férias",
-      "price": "Valor por confirmar",
-      "includes": [],
+      "price": "15 € por criança",
+      "includes": [
+        "Filme",
+        "Pipocas"
+      ],
       "excludes": [],
       "registrationStatus": "open",
       "id": "ferias-dezembro-29-2026",
       "title": "Cinema",
       "startDate": "2026-12-29",
-      "description": "Atividade da tarde: cinema, com bilhete incluído. Hora de saída e regresso a definir.",
+      "description": "Cinema na tarde de 29 de dezembro: 15 € por criança, com bilhete de cinema e pipocas incluídos. Escolha do filme na inscrição: Angry Birds ou Hexe – Reino da Magia. Horário a definir.",
       "image": "https://media.timeout.com/images/106331726/750/562/image.jpg",
       "url": "/atividades/ferias-dezembro-29/",
       "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026",
