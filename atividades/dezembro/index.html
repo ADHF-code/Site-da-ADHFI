@@ -14,6 +14,7 @@ form.addEventListener('submit',async e=>{
   const response=await fetch('/api/atividades-dezembro',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(data),signal:AbortSignal.timeout(20000)});
   const result=await response.json().catch(()=>({}));
   if(!response.ok||!result.ok||!result.reference||!result.proof)throw Error(result.error||'Não foi possível confirmar a gravação.');
+  if(result.alreadyRegistered){status.textContent='Já existe um pedido guardado para este participante. Referência: '+result.reference+'. As novas escolhas não foram acrescentadas. Para alterar atividades, contacta info@adhfi.com.';button.disabled=false;button.textContent='Pedido já existente';return;}
   location.assign('/atividades/dezembro/inscricao-recebida/?ref='+encodeURIComponent(result.reference)+'&proof='+encodeURIComponent(result.proof));
  }catch(e){status.textContent=(e?.message||'O pedido não foi confirmado.')+' Não voltes a preencher várias vezes. Contacta info@adhfi.com.';button.disabled=false;button.textContent='Tentar confirmar inscrição';}
 });
