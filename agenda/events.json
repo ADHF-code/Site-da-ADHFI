@@ -134,7 +134,8 @@
       "url": "/atividades/ferias-dezembro-21/",
       "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026",
       "registrationUrl": "/atividades/dezembro/",
-      "timelineOrder": 2
+      "timelineOrder": 2,
+      "archived": true
     },
     {
       "id": "ifc-natal-semana1-2026",
@@ -158,7 +159,8 @@
       "registrationStatus": "open",
       "registrationUrl": "https://ifchallenge.netlify.app/futsal/#inscricoes",
       "source": "IFC Christmas Camp 2026 · programação ADHFI",
-      "timelineOrder": 1
+      "timelineOrder": 1,
+      "archived": true
     },
     {
       "endDate": "2026-12-22",
@@ -181,7 +183,8 @@
       "url": "/atividades/ferias-dezembro-22/",
       "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026",
       "registrationUrl": "/atividades/dezembro/",
-      "timelineOrder": 1
+      "timelineOrder": 1,
+      "archived": true
     },
     {
       "endDate": "2026-12-23",
@@ -204,7 +207,8 @@
       "url": "/atividades/ferias-dezembro-23/",
       "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026",
       "registrationUrl": "/atividades/dezembro/",
-      "timelineOrder": 1
+      "timelineOrder": 1,
+      "archived": true
     },
     {
       "endDate": "2026-12-28",
