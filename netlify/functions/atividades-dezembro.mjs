@@ -1,4 +1,5 @@
 import {getStore} from '@netlify/blobs';
+import {saveRegistration} from '../lib/december-registration.mjs';
 
 const storage=()=>getStore({name:'adhfi-atividades-natal-2026',region:'eu-central-1',consistency:'strong'});
 const options=new Set([
@@ -10,7 +11,7 @@ const norm=x=>clean(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g
 const answer=(data,status=200)=>Response.json(data,{status,headers:{'cache-control':'private, no-store'}});
 async function digest(s){const hash=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return [...new Uint8Array(hash)].map(x=>x.toString(16).padStart(2,'0')).join('');}
 async function forwardToForms(r,url){
- const f=new URLSearchParams({'form-name':'atividades-dezembro-2026',origem:'adhfi',participante:r.participante,responsavel:r.responsavel,email:r.email,telefone:r.telefone,dados:'sim','bot-field':'',referencia:r.reference,filme_cinema:r.filme_cinema||''});
+ const f=new URLSearchParams({'form-name':'atividades-dezembro-2026',origem:'adhfi',participante:r.participante,responsavel:r.responsavel,email:r.email,telefone:r.telefone,dados:'sim','bot-field':'',referencia:r.reference,filme_cinema:r.filme_cinema||'',tipo_pedido:r.tipo_pedido||'inscricao'});
  for(const a of r.atividades)f.append('atividades',a);
  try{
  const response=await fetch(new URL('/atividades/dezembro/inscricao-recebida/',url),{method:'POST',headers:{'content-type':'application/x-www-form-urlencoded'},body:f.toString(),signal:AbortSignal.timeout(6000)});
@@ -44,16 +45,11 @@ export default async function handler(req){
  }
  try{
  const proof=await digest('Natal 2026|'+norm(email)+'|'+norm(participant));
- const key='inscricoes/'+proof,store=storage();
- const existing=await store.get(key,{type:'json',consistency:'strong'});
- if(existing?.reference)return answer({ok:true,reference:existing.reference,proof,alreadyRegistered:true});
  const reference='NAT26-'+crypto.randomUUID().slice(0,8).toUpperCase();
  const record={participant:participant,participante:participant,responsavel:guardian,email,telefone:phone,atividades:activities,filme_cinema:isCinema?(allowedFilms.has(cinemaFilm)?cinemaFilm:'Por escolher'):null,reference,createdAt:new Date().toISOString(),status:'Pedido recebido, vaga por confirmar'};
- const written=await store.setJSON(key,record,{onlyIfNew:true});
- const saved=await store.get(key,{type:'json',consistency:'strong'});
- if(!saved?.reference||saved.participante!==participant)throw Error('Persistência não verificada');
- if(written.modified)await forwardToForms(record,req.url);
- return answer({ok:true,reference:saved.reference,proof,alreadyRegistered:!written.modified});
+ const result=await saveRegistration(storage(),proof,record);
+ if(result.created||result.updated)await forwardToForms({...result.record,tipo_pedido:result.updated?'atualizacao':'inscricao'},req.url);
+ return answer({ok:true,reference:result.record.reference,proof,alreadyRegistered:!result.created,updated:result.updated});
  }catch(e){console.error('Christmas registration persistence failure',String(e).slice(0,150));return answer({error:'Não foi possível confirmar a gravação. Contacta a ADHFI antes de repetires.'},503);}
 }
 export const config={path:'/api/atividades-dezembro',rateLimit:{action:'rate_limit',aggregateBy:'ip',windowSize:60,windowLimit:20}};
