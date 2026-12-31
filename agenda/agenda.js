@@ -20,7 +20,9 @@ function render(){
  document.querySelectorAll('[data-valencia]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.valencia===valencia)));
 
  const count=visible.length;
- document.querySelector('#event-count').textContent=`${count} próximos eventos`;
+ const anyUpcoming=events.some(e=>!past(e));
+ document.querySelector('.agenda-tools').style.display=anyUpcoming?'':'none';
+ document.querySelector('#event-count').textContent=anyUpcoming?`${count} próximos eventos`:'';
  document.querySelector('#empty').hidden=!!(visible.length||(period==='past'&&history.length));
  document.querySelector('#desktop-agenda').hidden=!visible.length;
  const months=[...new Set(visible.map(e=>e.startDate.slice(0,7)))];

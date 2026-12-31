@@ -23,7 +23,8 @@
       "description": "Uma noite de enigmas, equipas e Halloween. Desafios por salas, sob pressão, com trabalho de equipa e muita criatividade.",
       "image": "/assets/halloween-2026-associados.webp",
       "url": "/atividades/halloween/",
-      "registrationStatus": "closed"
+      "registrationStatus": "closed",
+      "archived": true
     },
     {
       "id": "cinema-strada-2026",
@@ -48,7 +49,8 @@
       "description": "Escolhe o teu filme: Ebenezer às 12h50 ou O Gato do Chapéu às 13h30. Levar dinheiro para almoço no Strada.",
       "image": "/assets/agenda-cinema.webp",
       "url": "/atividades/cinema-strada/",
-      "registrationStatus": "closed"
+      "registrationStatus": "closed",
+      "archived": true
     },
     {
       "id": "kidzania-2026",
@@ -71,7 +73,8 @@
       "description": "Um dia em cheio. A tua cidade espera-te! Viagem de autocarro entre a associação e o UBBO. Escolhe cachorro ou pizza no formulário.",
       "image": "/assets/kidzania-adhfi.webp",
       "url": "/atividades/kidzania/",
-      "registrationStatus": "closed"
+      "registrationStatus": "closed",
+      "archived": true
     },
     {
       "endDate": "2026-12-08",
@@ -91,7 +94,8 @@
       "description": "Festa de Natal do Moinho do Bolinha com participação da ADHFI. Todas as famílias estão convidadas. Entrega das crianças participantes entre as 14h30 e as 15h00.",
       "image": "/assets/moinho-bolinha-logo.webp",
       "url": "/atividades/festa-natal-bolinha/",
-      "source": "Correção confirmada pela ADHFI em 28/11/2026"
+      "source": "Correção confirmada pela ADHFI em 28/11/2026",
+      "archived": true
     },
     {
       "id": "banquete-natal-2026",
@@ -111,7 +115,8 @@
       "description": "Enquanto jantam, descubram o enigma do desaparecimento do Rodolfo. Um grupo de teatro amador apresenta um mistério com pistas, personagens e suspeitos. Serás tu a descobrir?",
       "image": "/assets/banquete-rodolfo-2026-v2.webp",
       "url": "/atividades/banquete-natal/",
-      "registrationStatus": "closed"
+      "registrationStatus": "closed",
+      "archived": true
     },
     {
       "endDate": "2026-12-21",
@@ -234,7 +239,8 @@
       "image": "https://ubbo.pt/wp-content/uploads/2025/12/img_7747.jpeg",
       "url": "/atividades/ferias-dezembro-28/",
       "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026",
-      "registrationUrl": "/atividades/dezembro/"
+      "registrationUrl": "/atividades/dezembro/",
+      "archived": true
     },
     {
       "id": "ifc-natal-semana2-2026",
@@ -257,7 +263,8 @@
       "url": "/atividades/ifc-natal-semana2-2026/",
       "registrationStatus": "closed",
       "registrationUrl": "https://ifchallenge.netlify.app/futsal/#inscricoes",
-      "source": "IFC Christmas Camp 2026 · programação ADHFI"
+      "source": "IFC Christmas Camp 2026 · programação ADHFI",
+      "archived": true
     },
     {
       "endDate": "2026-12-29",
@@ -282,7 +289,8 @@
       "image": "https://media.timeout.com/images/106331726/750/562/image.jpg",
       "url": "/atividades/ferias-dezembro-29/",
       "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026",
-      "registrationUrl": "/atividades/dezembro/"
+      "registrationUrl": "/atividades/dezembro/",
+      "archived": true
     },
     {
       "endDate": "2026-12-30",
@@ -304,7 +312,8 @@
       "image": "https://supernova.eso.org/static/archives/images/wallpaper5/key_visual_phantom_of_the_universe_en_horizontal.jpg",
       "url": "/atividades/ferias-dezembro-30/",
       "source": "Plano de atividades 2026/2027; tardes indicadas pela Direção em 13/12/2026",
-      "registrationUrl": "/atividades/dezembro/"
+      "registrationUrl": "/atividades/dezembro/",
+      "archived": true
     }
   ]
 }
