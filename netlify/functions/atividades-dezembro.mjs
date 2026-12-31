@@ -27,29 +27,6 @@ export default async function handler(req){
   catch{return answer({verified:false},503);}
  }
  if(req.method!=='POST')return answer({error:'Método não permitido.'},405);
- const origin=req.headers.get('origin');
- if(origin&&origin!==url.origin)return answer({error:'Origem inválida.'},403);
- if(Number(req.headers.get('content-length')||0)>10000)return answer({error:'Pedido demasiado grande.'},413);
- let input;try{input=await req.json();}catch{return answer({error:'Dados inválidos.'},400);}
- if(clean(input?.['bot-field']))return answer({error:'Não foi possível validar o envio. Contacta a ADHFI.'},422);
- const participant=clean(input?.participante),guardian=clean(input?.responsavel),email=clean(input?.email,254).toLowerCase(),phone=clean(input?.telefone,25);
- const activities=Array.isArray(input?.atividades)?[...new Set(input.atividades.map(x=>clean(x,180)))]:[];
- const isCinema=activities.some(a=>a.startsWith('29/12 · Cinema'));
- const cinemaFilm=clean(input?.filme_cinema,80);
- const allowedFilms=new Set(['Angry Birds','Hexe – Reino da Magia']);
- const legacyCinema=activities.includes('29/12 · Cinema · Valor por confirmar');
- if(isCinema&&!legacyCinema&&!allowedFilms.has(cinemaFilm))return answer({error:'Escolhe Angry Birds ou Hexe – Reino da Magia para o Cinema.'},422);
- if(!isCinema&&cinemaFilm)return answer({error:'A escolha do filme exige selecionar a atividade Cinema.'},422);
- if(participant.length<2||guardian.length<2||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||phone.replace(/\D/g,'').length<9||!activities.length||activities.some(x=>!options.has(x))||input?.dados!=='sim'){
-  return answer({error:'Confirma os dados da família, as atividades e a autorização.'},422);
- }
- try{
- const proof=await digest('Natal 2026|'+norm(email)+'|'+norm(participant));
- const reference='NAT26-'+crypto.randomUUID().slice(0,8).toUpperCase();
- const record={participant:participant,participante:participant,responsavel:guardian,email,telefone:phone,atividades:activities,filme_cinema:isCinema?(allowedFilms.has(cinemaFilm)?cinemaFilm:'Por escolher'):null,reference,createdAt:new Date().toISOString(),status:'Pedido recebido, vaga por confirmar'};
- const result=await saveRegistration(storage(),proof,record);
- if(result.created||result.updated)await forwardToForms({...result.record,tipo_pedido:result.updated?'atualizacao':'inscricao'},req.url);
- return answer({ok:true,reference:result.record.reference,proof,alreadyRegistered:!result.created,updated:result.updated});
- }catch(e){console.error('Christmas registration persistence failure',String(e).slice(0,150));return answer({error:'Não foi possível confirmar a gravação. Contacta a ADHFI antes de repetires.'},503);}
+ return answer({ok:false,error:'As inscrições nas atividades de dezembro de 2026 estão encerradas.'},410);
 }
 export const config={path:'/api/atividades-dezembro',rateLimit:{action:'rate_limit',aggregateBy:'ip',windowSize:60,windowLimit:20}};
